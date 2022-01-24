@@ -2,7 +2,7 @@
 ```
 @startuml
 package docker {
-map "bfxx-nginx" {
+map aaa {
   ip => 192.168.0.100
   event_id => 2
   event_point_id => 0

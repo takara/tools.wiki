@@ -2,7 +2,7 @@
 ```
 @startuml
 'https://plantuml.com/component-diagram
-
+' コメント
 
 package "Some Group" {
   HTTP - [First Component]

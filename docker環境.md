@@ -1,9 +1,9 @@
 
 ```
 @startuml
-package bfxx_main {
-map user_event_point {
-  user_id => 99
+package docker {
+map bfxx-nginx {
+  ip => 192.168.0.100
   event_id => 2
   event_point_id => 0
   point => 0

@@ -23,5 +23,6 @@ user -left-> nginx : http
 nginx --> php_fpm
 source -> nginx_disk : mount
 source -> api_disk : mount
+nginx_disk - nginx : 読込
 @enduml
 ```

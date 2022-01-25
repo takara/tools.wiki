@@ -14,7 +14,8 @@ node php_fpm {
 node source {
 }
 }
-actor user -> nginx : http
+actor user
+user -> nginx : http
 nginx --> php_fpm
 source -> web : mount
 source -> api : mount

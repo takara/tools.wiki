@@ -1,12 +1,15 @@
 ```
 @startuml
 package docker {
-node bfxx_nginx {
+node web {
 node nginx {
+}
+node ssh {
 }
 }
 node api {
-
+node php_fpm {
+}
 }
 }
 @enduml

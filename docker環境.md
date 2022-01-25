@@ -16,7 +16,7 @@ node source {
 }
 user -> nginx : http
 nginx --> php_fpm
-spurce -> web : mount
-spurce -> api : mount
+source -> web : mount
+source -> api : mount
 @enduml
 ```

@@ -19,7 +19,7 @@ node source {
 }
 }
 actor user
-user -left-> nginx : http
+user -d-> nginx : http(s)
 nginx --> php_fpm
 source -u-> nginx_disk : mount
 source -u-> api_disk : mount

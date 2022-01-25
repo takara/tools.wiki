@@ -22,7 +22,7 @@ actor user
 user -left-> nginx : http
 nginx --> php_fpm
 source -u-> nginx_disk : mount
-source -> api_disk : mount
+source -u-> api_disk : mount
 nginx_disk -r-> nginx : 読込
 api_disk -r-> php_fpm : 読込
 @enduml

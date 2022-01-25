@@ -14,3 +14,10 @@ map aaa {
 }
 @enduml
 ```
+
+```
+@startuml
+package docker {
+}
+@enduml
+```

@@ -6,10 +6,10 @@ node nginx {
 }
 node ssh {
 }
-node nginx_disk {
-}
 }
 node api {
+node nginx {
+}
 node php_fpm {
 }
 node api_disk {

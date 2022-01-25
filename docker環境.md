@@ -14,12 +14,12 @@ map aaa {
 }
 @enduml
 ```
-node nginx {
-}
 
 ```
 @startuml
 package docker {
+node nginx {
+}
 }
 @enduml
 ```

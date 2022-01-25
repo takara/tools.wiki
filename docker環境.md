@@ -4,8 +4,6 @@ package docker {
 node web {
 node nginx {
 }
-node ssh {
-}
 }
 node api {
 node nginx {
@@ -23,7 +21,6 @@ user -d-> nginx : http(s)
 nginx --> php_fpm
 source -u-> nginx_disk : mount
 source -u-> api_disk : mount
-nginx_disk -r-> nginx : 読込
 api_disk -r-> php_fpm : 読込
 @enduml
 ```

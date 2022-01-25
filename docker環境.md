@@ -19,6 +19,10 @@ map aaa {
 @startuml
 package docker {
 node nginx {
+
+}
+node api {
+
 }
 }
 @enduml

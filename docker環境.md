@@ -14,6 +14,8 @@ map aaa {
 }
 @enduml
 ```
+node nginx {
+}
 
 ```
 @startuml

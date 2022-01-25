@@ -19,7 +19,7 @@ node source {
 actor user
 user -left-> nginx : http
 nginx --> php_fpm
-source -> /var/www : mount
+source -> "/var/www" : mount
 source -> api : mount
 @enduml
 ```

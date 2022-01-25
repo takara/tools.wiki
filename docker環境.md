@@ -12,6 +12,7 @@ node php_fpm {
 }
 }
 }
-user ->nginx
+user -> nginx : http
+nginx --> php_fpm
 @enduml
 ```

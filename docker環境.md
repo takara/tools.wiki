@@ -12,6 +12,8 @@ node nginx_disk {
 node api {
 node php_fpm {
 }
+node api_disk {
+}
 }
 node source {
 }
@@ -20,6 +22,6 @@ actor user
 user -left-> nginx : http
 nginx --> php_fpm
 source -> nginx_disk : mount
-source -> api : mount
+source -> api_disk : mount
 @enduml
 ```

@@ -2,8 +2,7 @@
 @startuml
 package docker {
 node web {
-node nginx {
-}
+node nginx {}
 }
 node api {
 node nginx {

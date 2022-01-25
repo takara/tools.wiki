@@ -21,7 +21,7 @@ node source {
 actor user
 user -left-> nginx : http
 nginx --> php_fpm
-source -> nginx_disk : mount
+source -u-> nginx_disk : mount
 source -> api_disk : mount
 nginx_disk -r-> nginx : 読込
 api_disk -r-> php_fpm : 読込

@@ -7,6 +7,8 @@ node nginx {
 node ssh {
 }
 }
+node /var/www {
+}
 node api {
 node php_fpm {
 }
